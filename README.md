@@ -37,7 +37,7 @@ My GitHub is a collection of projects across **Web Development, Data Analytics, 
 
 ### 📊 Data Analytics
 
-**[ndian Banking Sector Risk and Resilience Analysis](#)**
+**[ndian Banking Sector Risk and Resilience Analysis](https://github.com/Champion108/Indian-Banking-Sector-Risk-and-Resilience-Analysis)**
 
 > An analysis of the risk behaviour and recovery patterns of major Indian banks using historical stock-market data.
 
@@ -55,17 +55,10 @@ The project explores metrics such as:
 
 ---
 
-**[Fraud Detection Analysis](#)**
-
-> A machine-learning based analysis for detecting fraudulent transactions, focusing on handling highly imbalanced financial data and evaluating model performance using appropriate metrics.
-
-**Tech:** Python • Pandas • NumPy • Scikit-learn
-
----
 
 ### 🌐 Web Development
 
-**[Japan Tourism Website](#)**
+**[Japan Tourism Website](https://github.com/Champion108/tourJapan)**
 
 > An interactive tourism website designed to showcase destinations and experiences across Japan.
 
