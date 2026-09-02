@@ -8,13 +8,6 @@ My GitHub is a collection of projects across **Web Development, Data Analytics, 
 
 ## 🚀 What I Work With
 
-### 💻 Web Development
-
-* **Frontend:** React.js, JavaScript, HTML, CSS, Bootstrap
-* **Backend:** Node.js, Express.js
-* **Database:** MongoDB
-* **Other:** REST APIs, Git, GitHub, Postman, Vercel
-
 ### 📊 Data & Analytics
 
 * **Languages:** Python, SQL
@@ -30,6 +23,13 @@ My GitHub is a collection of projects across **Web Development, Data Analytics, 
 * BRD / TSD
 * Analytics Implementation
 * Data-driven Product Decisions
+
+### 💻 Web Development
+
+* **Frontend:** React.js, JavaScript, HTML, CSS, Bootstrap
+* **Backend:** Node.js, Express.js
+* **Database:** MongoDB
+* **Other:** REST APIs, Git, GitHub, Postman, Vercel
 
 ---
 
