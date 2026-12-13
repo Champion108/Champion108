@@ -37,7 +37,7 @@ My GitHub is a collection of projects across **Web Development, Data Analytics, 
 
 ### 📊 Data Analytics
 
-**[ndian Banking Sector Risk and Resilience Analysis](https://github.com/Champion108/Indian-Banking-Sector-Risk-and-Resilience-Analysis)**
+**[Indian Banking Sector Risk and Resilience Analysis](https://github.com/Champion108/Indian-Banking-Sector-Risk-and-Resilience-Analysis)**
 
 > An analysis of the risk behaviour and recovery patterns of major Indian banks using historical stock-market data.
 
